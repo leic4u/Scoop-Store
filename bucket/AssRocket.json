@@ -3,7 +3,7 @@
     "description": "Subtitles transformer",
     "homepage": "https://github.com/mojie126/AssRocket-Release",
     "license": "Proprietary",
-    "url": "https://github.com/mojie126/AssRocket-Release/releases/download/R2026.11.26/AssRocket-R2026.11.26-x64.exe",
+    "url": "https://github.com/mojie126/AssRocket-Release/releases/download/R2026.11.26/AssRocket-R2026.11.26-x64.exe#/AssRocket.exe",
     "hash": "334200bf841af71d4b1be5e79344cc2f504bd7249241f1ef8413e0da678726d6",
     "bin": "AssRocket.exe",
     "shortcuts": [
@@ -17,6 +17,6 @@
         "github": "https://github.com/mojie126/AssRocket-Release"
     },
     "autoupdate": {
-        "url": "https://github.com/mojie126/AssRocket-Release/releases/download/R$version/AssRocket-R$version-x64.exe"
+        "url": "https://github.com/mojie126/AssRocket-Release/releases/download/R$version/AssRocket-R$version-x64.exe#/AssRocket.exe"
     }
 }

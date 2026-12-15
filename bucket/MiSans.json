@@ -1,8 +1,8 @@
 {
   "##": "This package has to be updated manually beacuse of Xiaomi does not declare the version of MiSans in websites.",
-  "version": "4.003",
+  "version": "4.009",
   "description": "MiSans is an enormous font family that covers over 20 writing systems and supports more than 600 languages and 100,000 characters. (Simplified Chinese variant)",
-  "homepage": "https://github.com/adobe-fonts/source-han-sans/",
+  "homepage": "https://hyperos.mi.com/font",
   "license": "OFL-1.1",
   "url": "https://hyperos.mi.com/font-download/MiSans.zip",
   "hash": "8FB800D83691E152E48ED0EB255C91E15EBBDB93104BBFF02A75CAD26FBCE9CB",

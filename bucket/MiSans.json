@@ -5,7 +5,7 @@
   "homepage": "https://hyperos.mi.com/font",
   "license": "OFL-1.1",
   "url": "https://hyperos.mi.com/font-download/MiSans.zip",
-  "hash": "8FB800D83691E152E48ED0EB255C91E15EBBDB93104BBFF02A75CAD26FBCE9CB",
+  "hash": "b6aa1fc827035922612df8edf36e5609bca1c5441e25cd57572204569b7b81d9",
   "extract_dir": "MiSans/otf",
   "installer": {
     "script": [
